@@ -1,0 +1,8 @@
+[test]
+# No workflows/ yet, so the ladder stops at instantiation: there is nothing for
+# the execution level to run. Add workflows and append "execution" to enable it.
+levels = ["syntax", "javascript", "install", "registration", "instantiation"]
+publish = true
+
+[test.platforms]
+platforms = ["linux", "macos", "windows", "windows_portable", "macos_desktop", "windows_desktop", "linux_cuda", "windows_cuda", "windows_portable_cuda", "windows_desktop_cuda"]
